@@ -11,3 +11,7 @@ shadcn 是跨平台外观验收的默认视觉基准。平台索引按组件链�
 | 5 | Compose Desktop | [Compose Desktop](./cmp-desktop/Index.md) |
 
 本端截图文件名包含变体、状态和深浅色。来源提交和审核运行记录见基准提交说明。
+
+## 动画基准
+
+[按组件和用例浏览动画基准帧](./animations/Index.md)。
