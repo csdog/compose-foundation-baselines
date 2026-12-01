@@ -1,6 +1,6 @@
 # Popover
 
-对照状态为展开态。 [shadcn 示例和采集记录](https://github.com/csdog/shadcn-baselines/blob/3369d6e3dfaee687b5e4a130fa3a05a6dd1ee1ce/popover/Index.md)
+对照状态为展开态。 [shadcn 示例和采集记录](https://github.com/csdog/shadcn-baselines/blob/bf3adac3260a2bc302c3a69d225bf8916ed417ec/popover/Index.md)
 
 | 序号 | 主题 | Compose Desktop | shadcn 视觉基准 |
 | ---: | --- | --- | --- |

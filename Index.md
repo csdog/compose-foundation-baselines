@@ -4,7 +4,7 @@ shadcn 是跨平台外观验收的默认视觉基准。平台索引按组件链�
 
 | 序号 | 图集 | 索引 |
 | ---: | --- | --- |
-| 1 | shadcn 上游视觉基准 | [组件和参考截图](https://github.com/csdog/shadcn-baselines/blob/3369d6e3dfaee687b5e4a130fa3a05a6dd1ee1ce/Index.md) |
+| 1 | shadcn 上游视觉基准 | [组件和参考截图](https://github.com/csdog/shadcn-baselines/blob/bf3adac3260a2bc302c3a69d225bf8916ed417ec/Index.md) |
 | 2 | Compose Web | [Compose Web](./web/Index.md) |
 | 3 | Compose Multiplatform Android | [Compose Multiplatform Android](./mobile/cmp-android/Index.md) |
 | 4 | SwiftUI iOS | [SwiftUI iOS](./mobile/swiftui/Index.md) |
