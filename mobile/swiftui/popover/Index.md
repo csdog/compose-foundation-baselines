@@ -1,6 +1,6 @@
 # Popover
 
-对照状态为初始态。 [shadcn 示例和采集记录](https://github.com/csdog/shadcn-baselines/blob/bf3adac3260a2bc302c3a69d225bf8916ed417ec/popover/Index.md)
+对照状态为初始态。 [shadcn 示例和采集记录](https://github.com/csdog/shadcn-baselines/blob/429887bae043acd4d3ea70bfbce924bc77353a7e/popover/Index.md)
 
 | 序号 | 主题 | SwiftUI iOS | shadcn 视觉基准 |
 | ---: | --- | --- | --- |
